@@ -85,7 +85,7 @@ jobs:
           NEXT_PUBLIC_SUPABASE_URL: http://127.0.0.1:54321
           NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY: ci
       - run: pnpm --filter @app/web exec playwright install chromium
-      - name: Tests de punta a punta (sin Supabase: solo flujos sin sesión)
+      - name: Tests de punta a punta (sin Supabase, solo flujos sin sesión)
         env:
           NEXT_PUBLIC_SUPABASE_URL: http://127.0.0.1:54321
           NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY: ci
