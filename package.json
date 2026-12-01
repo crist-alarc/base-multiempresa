@@ -1,0 +1,21 @@
+{
+  "name": "base-multiempresa",
+  "private": true,
+  "packageManager": "pnpm@10.28.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "pnpm --filter @app/web dev",
+    "dev:mobile": "pnpm --filter @app/mobile start",
+    "build": "pnpm --filter @app/web build",
+    "typecheck": "pnpm -r typecheck",
+    "test": "pnpm -r --filter=!@app/db test",
+    "test:db": "pnpm --filter @app/db test",
+    "i18n:check": "pnpm --filter @app/i18n test"
+  },
+  "devDependencies": {
+    "typescript": "~5.9.3",
+    "vitest": "^5.1.2"
+  }
+}

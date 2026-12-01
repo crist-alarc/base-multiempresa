@@ -1,0 +1,36 @@
+node_modules/
+.next/
+out/
+dist/
+build/
+coverage/
+.turbo/
+*.tsbuildinfo
+next-env.d.ts
+
+# Expo
+.expo/
+apps/mobile/android/
+apps/mobile/ios/
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Entorno: los secretos nunca van al repositorio
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Supabase local
+packages/db/supabase/.branches/
+packages/db/supabase/.temp/
+
+# Playwright
+apps/web/test-results/
+apps/web/playwright-report/
+
+.DS_Store
+.expo-export-check/

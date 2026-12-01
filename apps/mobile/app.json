@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "Base Multiempresa",
+    "slug": "base-multiempresa",
+    "scheme": "basemultiempresa",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "bundleIdentifier": "com.example.basemultiempresa",
+      "supportsTablet": true,
+      "infoPlist": { "CFBundleAllowMixedLocalizations": true }
+    },
+    "android": {
+      "package": "com.example.basemultiempresa"
+    },
+    "locales": {
+      "es": "./locales/es.json",
+      "en": "./locales/en.json"
+    },
+    "plugins": ["expo-router", "expo-secure-store", "expo-localization"],
+    "experiments": { "typedRoutes": true },
+    "runtimeVersion": { "policy": "appVersion" }
+  }
+}
